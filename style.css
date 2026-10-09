@@ -1,5 +1,4 @@
 :root {
-
 	--primary-colour: #3e275a;
 	--secondary-colour: #4b0082; 
 	--link-colour: #750abe;
@@ -7,60 +6,58 @@
 	--background: #fdfafe;
 }
 
-ul {
-	list-style: none;
-}
+/* Header section code */
 
-a {
-	color: var(--link-colour);
-}
-
-header {
-    display: inline-block;
-    margin-bottom: 2rem;
+.header {
+	width: 100%;
+	display: flex;
+    flex-wrap: wrap; 
+	align-items: center;
+	justify-content: space-between;
+	padding: 15px 1rem 2rem 1rem;
+    color: var(--secondary-colour);
 	font-family: Helvetica, sans-serif;
-	color: var(--secondary-colour);
 }
 
-header li {
-	display: inline-block;
-	margin: 0 2em;
-}
-
-header li a {
-	display: block;
-	padding: 0.5em 1.5em;
-}
-
-header li a:hover {
-	background: var(--accent-background);
-}
-
-.nav {
-    border: 2px var(--primary-colour) solid;
-	font-size: 1.2em;
-}
-
-.current {
-	background: var(--accent-background);
-}
-
-.title {
+.logo {
+    display: flex;
 	margin-left: 0em;
     margin-right: 6em;
-	font-size: 1.4em;
+    margin-bottom: 1.5rem;
+	font-size: 2.5em;
+	font-weight: 700;
+    align-self: center;
 }
 
-body{
-	background: var(--background);
+.navbar {
+    line-height: 2.5;
+    flex-basis: 100%;
+    text-align: center;
 }
+
+.navbar a {
+    border: 2px var(--primary-colour) solid;
+	font-size: 1.2em;
+	color: var(--link-colour);
+	margin-right: 3rem;
+	padding: 0.5em 1.5em;
+    break-inside: avoid;
+    white-space: nowrap;
+}
+
+.navbar a:hover,
+.navbar a.active {
+	background: var(--accent-background);
+	color: var(--text-color);
+}
+
+/* Sections code */
 
 section {
   	padding-top: 5rem;
-	margin:5% auto;
+	margin:3rem 1rem auto;
 	padding:0 .6em;
 	font-family: Helvetica, sans-serif;
-	margin-right: 50em;
 	max-width: 50em;
 	color: var(--primary-colour);
 }
