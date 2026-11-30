@@ -1,0 +1,72 @@
+Bac blanc NSI - répartition des questions
+
+Python : Chapitres 1 à 3
+
+8 questions (1 : 0 ; 2 : 6 ; 3 : 2)
+
+Binaire : Chapitres 4 à 7
+
+12 questions (4 : 8 ; 5 : 1 ; 6 : 2 ; 7 : 1) 
+
+Architecture de Von Neumann et simulation CPU : Chapitres 8 et 9
+10 questions
+
+
+
+Algorithmique : Chapitres 10 à 12
+
+12 questions
+
+
+___________________________________________________________
+
+Chapitre 1
+
+1, 2, 3, 4, 5, 6, 7, 8, 9, 12
+reste 10, 11
+
+12 questions 7%
+
+Chapitre 2
+
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 35, 47, 83
+reste 30, 32, 33, 34, 36, 37, 38 à 46, 48 à 82, 84 à 109
+
+109 questions 69%
+
+Chapitre 3
+
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 17, 23, 24, 25, 27, 30
+reste 13, 14, 15, 16, 18, 19, 20, 21, 22, 26, 28, 29, 31 à 36
+
+36 questions 23%
+
+Chapitre 4
+rien fait (59 questions) 66%
+2 à 8, 10, 
+reste 9, 11 à fin
+
+Chapitre 5
+rien fait (9 questions) 10%
+1
+reste 2 à fin
+
+Chapitre 6
+rien fait (16 questions) 18%
+1, 2
+reste 3 à fin
+
+Chapitre 7
+tout fait (6 questions) 7%
+
+Chapitres 8 et 9
+
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22 
+reste 19
+
+Chapitres 10 à 12 et 30 à 32
+73 questions
+
+2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 23, 28, 30, 31, 33, 35, 36, 52, 53, 55, 68, 69 
+reste 22, 24, 25, 27, 32, 38, 39, 40, 44, 45 à 51, 54, 56, 58, 61, 62, 63, 66, 70, 71, 72, 73
+Chap. 30 à 32 : 1, 6, 14, 21, 26, 29, 34, 37, 41, 42, 43, 57, 59, 60, 64, 65, 67, 

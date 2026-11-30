@@ -1,0 +1,8 @@
+
+- Les principaux éléments qu'on peut mettre dans un circuit électrique et leur rôle (fils, lampe, interrupteur, pile et générateur, moteur, domino...)
+- La manière de les relier entre eux
+- Passage de la représentation sous forme de photo à la représentation sous forme de schéma
+analogie avec d'autres représentations ? carte représentant un lieu, carte routière
+C'est probablement le moment de leur faire essayer d'allumer la petite ampoule avec une pile
+- Vidéo de comment schématiser un circuit électrique
+- Pratique sur des petits exemples simples

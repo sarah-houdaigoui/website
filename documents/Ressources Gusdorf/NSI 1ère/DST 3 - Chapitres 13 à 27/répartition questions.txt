@@ -1,0 +1,34 @@
+DST 2 NSI - répartition des questions
+
+Système d'exploitation, lignes de commande et langages de programmation : 
+Chapitres 13 et 14 (52 questions) & Chapitre 15 (64 questions)
+
+16 (=8+8) questions
+
+Réseaux : Chapitres 16 à 20 (21 questions)
+
+10 questions 
+
+Le Web : Chapitre 21 à 27 (76 questions)
+
+16 questions
+___________________________________________________________
+Chapitres 13 et 14 
+52 questions
+
+1 à 9, 12, 15, 16 à 17, 19, 21 à 23, 28, 30 à 31
+reste 10, 11, 13, 14, 18, 20, 24 à 27, 29, 32 à 52
+
+Chapitre 15
+
+1 à 5, 9 à 16, 19, 21, 22, 24, 26, 37, 39, 43 à 44, 53 à 54, 62
+reste 6 à 8, 17, 18, 20, 23, 25, 27 à 36, 38, 40 à 42, 45 à 52, 55 à 61, 63 à fin
+
+Séquence Réseau
+
+Tout est fait sauf 14
+
+Séquence Web
+
+1 à 5, 8, 10 à 11, 13 à 15, 17, 19, 22 à 25, 27, 30, 32, 35 à 38, 40 à 43, 52, 55 à 56, 58, 60, 64, 68, 71, 74
+reste 1, 6, 7, 8, 9, 12, 16, 18, 20, 21, 26, 28, 29, 31, 33, 34, 39, 44 à 51, 53, 54, 57, 59, 61, 62, 63, 65, 66 67, 69, 70, 72, 73, 75 à fin

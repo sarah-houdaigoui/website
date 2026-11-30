@@ -1,0 +1,6 @@
+      MOV R0, #0
+while:
+      ADD R0, R0, #1
+      CMP R0, #3
+      BLT while
+      HALT

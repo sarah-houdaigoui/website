@@ -1,0 +1,423 @@
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{algorithm}
+\usepackage{enumitem}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage[noend]{algpseudocode}
+\usepackage{verbatim}
+\renewcommand{\P}{\mathcal{P}}
+\renewcommand{\algorithmicforall}{\textbf{for each}}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{type1cm}
+
+\theoremstyle{plain}
+%\renewtheorem{theorem}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{claim}[theorem]{Claim}
+%\newtheorem{corollary}[theorem]{Corollary}
+%\theoremstyle{definition}
+%\newtheorem{definition}{Definition}
+
+
+%\usepackage[pdftex,colorlinks,linkcolor=black,urlcolor=black,citecolor=black]{hyperref}
+\usepackage{csquotes}
+
+%couleur du diapo
+\definecolor{lightblue}{RGB}{0,153,153}
+
+\usetheme{Warsaw}
+\setbeamercolor{structure}{fg=lightblue}
+\title{Chapitre 1}
+\subtitle{Python : les bases}
+\author{Numérique et Sciences Informatiques (NSI)}
+\date{31/08/2021}
+
+\begin{document}
+
+%\lstset{language=Python}
+
+\small
+
+\begin{frame}
+	\titlepage
+\end{frame}
+
+\begin{frame}
+	\tableofcontents
+\end{frame}
+
+\begin{frame}
+	\frametitle{Introduction}
+	\Large \centering {Programmer avec un ordinateur, c'est quoi ?}	
+\end{frame}
+
+\normalsize
+\section{Notion de variable}
+\begin{frame}[fragile]
+	\frametitle{Notion de variable}
+	\begin{block}{}
+	\begin{verbatim}
+	i = 12
+	\end{verbatim}
+	\end{block}
+	
+	\vspace{0.4cm}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	i = 5.2
+	\end{verbatim}
+	\end{block}
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Notion de variable}
+	\begin{block}{}
+	\begin{verbatim}
+	a = 12
+	b = 5.2
+	
+	type(a)
+	type(b)
+	\end{verbatim}
+	\end{block}
+	
+	\pause
+	Le type de $a$ est {\ttfamily int} et celui de $b$ est {\ttfamily float}.
+\end{frame}
+
+\section{Un peu de calculs}
+\begin{frame}[fragile]
+	\frametitle{Un peu de calculs}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	a = 5
+	b = 16
+	c = 3.14 / 2
+	d = b / a
+	e = b // a
+	f = b % a
+	g = a + b
+	h = a
+	\end{verbatim}
+	\end{block}
+	
+	\vspace{0.3cm}
+	
+	\pause
+	Les signes utilisés sont classiques : +, - , * (multiplication), / (division), // (division euclidienne) ou encore \% (modulo : reste d'une division euclidienne).
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Un peu de calculs}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	a = 11
+	a = a + 1
+	\end{verbatim}
+	\end{block}
+	                
+	\pause
+	Que vaut $a$ à la fin du programme ?
+	
+	\pause \ding{222} On appelle cette opération une incrémentation.
+\end{frame}
+
+\section{Chaînes de caractères}
+\begin{frame}[fragile]
+	\frametitle{Chaînes de caractères}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	ma_chaine = "Bonjour le monde !"
+	\end{verbatim}
+	\end{block}
+	
+	\pause
+	ma\_chaine est de type {\ttfamily string} (abrégé en str).
+	\pause
+	\vspace{0.3cm}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	a = "Hello"
+	b = "World"
+	mon_expression = a + b
+	\end{verbatim}
+	\end{block}
+	
+	Que vaut mon\_expression à la fin du programme ?
+	\pause
+	\ding{222} \textit{HelloWorld}
+
+	\pause Cette opération s'appelle la concaténation.
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Chaînes de caractères}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	ma_chaine_1 = "Bonjour "
+	ma_chaine_2 = "le "
+	res = ma_chaine_1 + ma_chaine_2 + "monde!"
+	\end{verbatim}
+	\end{block}
+	
+	Que vaut res à la fin du programme ?
+	\pause
+	\ding{222} \textit{Bonjour le monde!}
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Chaînes de caractères}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	a = "Nombre de pommes : "
+	b = 4 
+	c = a + b
+	\end{verbatim}
+	\end{block}
+	
+	Que se passe-t-il lorsque l'on exécute ce programme ?
+	\pause
+	\ding{222} erreur
+	
+	\pause
+	\vspace{0.3cm}
+	\begin{block}{}
+	\begin{verbatim}
+	a = "Nombre de pommes : "
+	b = 4 
+	c = a + str(b)
+	\end{verbatim}
+	\end{block}
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Chaînes de caractères}
+	
+	\begin{block}{}
+	\begin{verbatim}
+	a = "Nombre de pommes :"
+	b = 4 
+	c = f"{a} {b}"
+	\end{verbatim}
+	\end{block}
+	
+	Que vaut $c$ à la fin du programme ?
+	\pause
+	\ding{222} Nombre de pommes : 4
+	
+	\pause
+	$c$ est de type {\ttfamily fstring}.
+	
+	\pause
+	\vspace{0.3cm}
+	\begin{block}{}
+	\begin{verbatim}
+	num_train = 4232
+	dest = "Paris" 
+	c = f"Le train numéro {num_train} à destination de {dest} 
+	entre en gare" 
+	\end{verbatim}
+	\end{block}
+	
+	\pause
+	\ding{222} "Le train numéro 4232 à destination de Paris entre en gare"
+\end{frame}
+
+\section{Les fonctions}
+\subsection{Notion de fonction}
+\begin{frame}[fragile]
+	\frametitle{Notion de fonction}
+	
+	\begin{figure}
+	\centering
+	\includegraphics[scale=0.5]{fonction1.png}
+	%\caption{}%
+	\end{figure}
+	
+	Si nous avons $y = 3x+2$, pour une valeur donnée de $x$, nous aurons une valeur de $y$.
+
+	\textbf{Exemple :} $x=4$ donc $y= 14$ ($y = 3\times4+2=14$).
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Notion de fonction}
+	
+	\begin{figure}
+	\centering
+	\includegraphics[scale=0.5]{fonction2.png}
+	%\caption{}%
+	\end{figure}
+	
+	\pause
+	\begin{block}{}
+	\begin{verbatim}
+	def nom_de_la_fonction(parametre):
+    instruction_1
+    instruction_2
+    return y
+	suite programme 
+	\end{verbatim}
+	\end{block}
+	
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Notion de fonction}
+	\begin{block}{}
+	\begin{verbatim}
+	def ma_fonction(x):
+    y = 3 * x + 2
+    return y
+	solution = ma_fonction(4)
+	\end{verbatim}
+	\end{block}
+	
+	Que vaut solution ? \pause \ding{222} 14
+	
+	\pause 
+	\vspace{0.3cm}
+	\begin{block}{}
+	\begin{verbatim}
+	def ma_fonction(x, b):
+    y = 2 * x + b
+    return y
+	solution = ma_fonction(4, 3)
+	\end{verbatim}
+	\end{block}
+	
+	Que vaut solution ? \pause \ding{222} 11
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Notion de fonction}
+	\begin{block}{}
+	\begin{verbatim}
+	def dit_bonjour(nom, age):
+    phrase = f"Bonjour {nom}, vous avez {age} ans."
+    return phrase
+	p = dit_bonjour("toto", 16) 
+	\end{verbatim}
+	\end{block}
+	
+	Que vaut $p$ ? \pause \ding{222} "Bonjour toto, vous avez 16 ans."
+	
+\end{frame}
+
+\subsection{Les fonctions natives de python}
+\begin{frame}[fragile]
+	\frametitle{Les fonctions natives de python}
+	
+	\begin{itemize}[label=\textbullet]
+		\pause
+		\item fonction \textit{type}
+		\pause
+		\item fonction \textit{str}
+		\pause
+		\item fonction \textit{print}
+		
+		\textbf{Exemple :} print(6+3) \ding{222} affiche 9 à l'écran.
+		\pause
+		\item fonction \textit{len}
+		
+		\textbf{Exemple :} len("azerty") \ding{222} vaut 6.
+	\end{itemize}
+\end{frame}
+
+\subsection{Les modules en Python}
+\begin{frame}[fragile]
+	\frametitle{Les modules en Python}
+	\pause
+	\begin{block}{}
+	\begin{verbatim}
+	import math
+	\end{verbatim}
+	\end{block}
+	
+	\vspace{0.3cm}
+	\pause
+	\begin{block}{}
+	\begin{verbatim}
+	import math
+
+	a = 5
+	b = 16
+	c = 3.14
+	puis = math.pow(a,3)
+	racine = math.sqrt(b)
+	s = math.sin(c)
+	\end{verbatim}
+	\end{block}
+	
+	\pause
+	Après l'exécution de ce programme :
+	\begin{itemize}[label=\textbullet]
+		\item la variable $puis$ aura pour valeur $5^3$ = 125.
+		\item la variable $racine$ aura pour valeur 4 (racine carrée de 16).
+		\item la variable $s$ aura pour valeur 0.05 (le sinus de 3.14 est 0.05).
+	\end{itemize}
+\end{frame}
+
+\subsection{Les fonctions et le mot clé return}
+\begin{frame}[fragile]
+	\frametitle{Les fonctions et le mot clé return}
+	\begin{block}{}
+	\begin{verbatim}
+	def ma_fonction(i):
+    d = 5
+    z = i + d
+	\end{verbatim}
+	\end{block}
+	
+	\begin{figure}
+	\centering
+	\includegraphics[scale=0.5]{fonction3.png}
+	%\caption{}%
+	\end{figure}
+\end{frame}
+
+\begin{frame}
+	\frametitle{Place à la pratique !}
+	\begin{figure}
+	\centering
+	\includegraphics[scale=0.25]{basthon1.png}
+	\caption{Environnement de travail Basthon - \url{basthon.fr}}%
+	\end{figure}
+	
+	% numéros des activités à faire
+\end{frame}
+
+\begin{frame}
+	\frametitle{Place à la pratique !}
+	\begin{figure}
+	\centering
+	\includegraphics[scale=0.25]{basthon2.png}
+	\caption{Environnement de travail Basthon - \url{basthon.fr}}%
+	\end{figure}
+	
+	% numéros des activités à faire
+\end{frame}
+
+\begin{frame}
+	\frametitle{Place à la pratique !}
+	\centering \Large Activités 1.1 à 1.8
+\end{frame}
+% fin de la première partie du cours : on va sur une application sur Basthon et Pyzo
+
+\end{document}

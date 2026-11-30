@@ -1,0 +1,24 @@
+Contenu de la séance 9 (Informatique 6e) :
+
+Travail personnel : conclusion sur l'écriture de mail
+
+___________________________________________________________
+
+La communication sur Internet / Internet : respect des lois
+- reprendre la partie communication sur Internet du cours d'informatique + les organismes de contrôle
++ le dark web ??
+- en dériver une activité sur table : repérer une atteinte au droit d'image, repérer une atteinte aux droits d'auteur, repérer les différents types de propos interdits
+- Est-ce que je mets les mots "violents" en clair ou est-ce que je mets des points de suspension ? Comment je canalise les élèves sur cette activité ?
+
+___________________________________________________________
+
+Arborescence de fichiers et extension de fichiers
+- reprendre la partie arborescence et extension du cours d'informatique en l'agrémentant un petit peu (def d'arborescence, différentes extensions) X
+- ajouter une petite partie du cours de 2nde sur les URL
+(représentation sous forme d'arbre de l'organisation des fichiers sur l'ordinateur) X 
+avec mini activité (ex : comment accéder au fichier xxx depuis le bureau ?) X
+- activité sur ordinateur à propos de l'arborescence de fichiers : X
+	- créer sur le bureau une arborescence qui correspond à celle représentée (choisir soi-même les fichiers photos, word, etc à mettre au niveau des feuilles) X
+	- créer un raccourci sur l'arborescence réalisée ci-dessus + représenter sur l'arborescence le raccourci qui a été rajouté X
+	- s'amuser : le raccourci vers le dossier dans lequel on est + représenter la structure de cet "arborescence"/de ce dossier X
+	- si ils ont fini : finir l'activité de la séance précédente + rajouter sur la fiche d'activité d'autres propositions pour une course wikipédienne.

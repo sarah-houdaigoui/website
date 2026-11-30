@@ -1,0 +1,40 @@
+cahier des charges c'est énorme
+
+(￣ε(#￣)☆╰╮o(￣皿￣///)
+
+====================
+
+jeux : Snak
+un snake 
+Fait par Majid-Nour, Henry et Samuel
+
+====================
+-manger les petite chose en manipulant un sneak qui devien de plus en plus long a chaque fois qui mange quell que chose
+
+-Etat : Sans template, Python, NF and NGM, codé de 0.
+
+-aucune condition de victoirjeux de survie, jeu infini, 
+
+-condition de défaite : entrer en coalision avec lui même ou les murs
+
+- Edouard Snak (le serpent), des pommes qui apparaisse alléatoirement, dans une ancainte fermé vue de haut 
+
+-le joueur controle le déplacement d'Edouard avec les 4 touches directionelles (flèches)
+
+-game over si on percute un mur ou soit même, longueur +2 ( à la variable longueur_édouard) si on mange une pomme avec la tête du snak
+
+-score : le plus de pomme manger 
+-évolution : +1 de longueur
+
+========================
+
+
+========================
+
+
+
+- forme des éléments : sol cadriller, 4 mur, pomme (taille d'une case)
+
+couleurs : sol et mur: tout en noir saufe les trais au sol en blanc pour se repérer, snak : en vert , pomme: on sait pas
+
+-taille des élément : on ne sait pas 

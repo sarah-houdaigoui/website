@@ -1,0 +1,9 @@
+\select@language {french}
+\beamer@sectionintoc {1}{Notion de variable}{4}{0}{1}
+\beamer@sectionintoc {2}{Un peu de calculs}{7}{0}{2}
+\beamer@sectionintoc {3}{Cha\IeC {\^\i }nes de caract\IeC {\`e}res}{12}{0}{3}
+\beamer@sectionintoc {4}{Les fonctions}{27}{0}{4}
+\beamer@subsectionintoc {4}{1}{Notion de fonction}{27}{0}{4}
+\beamer@subsectionintoc {4}{2}{Les fonctions natives de python}{36}{0}{4}
+\beamer@subsectionintoc {4}{3}{Les modules en Python}{41}{0}{4}
+\beamer@subsectionintoc {4}{4}{Les fonctions et le mot cl\IeC {\'e} return}{45}{0}{4}
