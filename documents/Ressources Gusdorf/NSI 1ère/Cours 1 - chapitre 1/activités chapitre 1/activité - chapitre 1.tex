@@ -1,0 +1,414 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{algorithm}
+\usepackage{enumitem}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage[noend]{algpseudocode}
+\usepackage{verbatim}
+\usepackage{moreverb}
+\renewcommand{\P}{\mathcal{P}}
+\renewcommand{\algorithmicforall}{\textbf{for each}}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{type1cm}
+
+%\theoremstyle{plain}
+%\renewtheorem{theorem}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+%\newtheorem{claim}[theorem]{Claim}
+%\newtheorem{corollary}[theorem]{Corollary}
+%\theoremstyle{definition}
+%\newtheorem{definition}{Definition}
+
+
+%\usepackage[pdftex,colorlinks,linkcolor=black,urlcolor=black,citecolor=black]{hyperref}
+\usepackage{csquotes}
+
+%couleur du diapo
+\definecolor{lightblue}{RGB}{0,153,153}
+
+\title{ Activités - Chapitre 1 \\
+Python : les bases}
+\author{Numérique et Sciences Informatiques (NSI)}
+\date{31/08/2021}
+
+
+
+\begin{document}
+
+\maketitle
+
+\section*{activité 1.1}
+Dans la fenêtre "éditeur", saisissez le programme suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+print("hello world !")
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Cliquez sur "Exécuter" afin d'exécuter le programme qui vient d'être saisi.
+
+Vous devez voir le message "hello world !" apparaître dans la console.
+
+\section*{activté 1.2}
+Dans la partie "éditeur", saisissez le code suivant :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+point_de_vie = 15
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Après avoir exécuté le programme en cliquant sur "Exécuter", il est possible de connaitre la valeur de la variable point\_de\_vie en tapant le nom de la variable dans la "console".
+
+\vspace{0.15cm}
+Tapez point\_de\_vie dans la partie console.
+
+Après avoir appuyé sur la touche "Entrée", vous devriez voir la valeur associée au nom point\_de\_vie s'afficher dans la console.
+
+\vspace{0.15cm}
+\textbf{N.B. :} Dans la suite la procédure sera toujours la même :
+\begin{itemize}
+	\item Vous utiliserez la partie "éditeur" pour saisir votre programme.
+	\item Vous utiliserez la partie "console" pour afficher la valeur d'une variable.
+\end{itemize}
+
+\section*{activté 1.3}
+Testez le programme suivant :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+a = 5.2
+b = 12
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Après avoir exécuté ce programme, tapez type(a) puis type(b) dans la console.
+
+\vspace{0.15cm}
+Vérifiez que le type de la variable a est float et le type de la variable b est int.
+
+\section*{activité 1.4}
+Quelles sont les valeurs des variables suivantes : d, e, f, g, h et i après l'exécution du programme ci-dessous ?
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+import math
+a = 5
+b = 16
+c = 3.14 / 2
+d = b / a
+e = b // a
+f = b \% a
+g = math.pow(a,2)
+h = math.sqrt(b)
+i = math.sin(c)
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Vérifiez vos réponses à l'aide de la console.
+
+\section*{activité 1.5}
+Soit le programme suivant :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+a = "Hello"
+b = "World"
+mon_expression = a + b
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Vérifiez à l'aide de la console que la variable mon\_expression a bien pour valeur HelloWorld.
+
+\section*{activité 1.6}
+Soit le programme suivant :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+mon_nombre = 5
+res = f"Nombre de personnes : {mon_nombre}"
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Vérifiez à l'aide de la console que la variable res a bien pour valeur la chaîne de caractères Nombre de personnes : 5.
+
+\newpage
+
+\section*{activité 1.7}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fonction(x):
+    y = 3 * x + 2
+    return y 
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Il est possible d'utiliser la console pour évaluer une fonction pour une valeur de paramètre donnée.
+
+\vspace{0.15cm}
+Après avoir exécuté le programme ci-dessus, tapez dans la console ma\_fonction(4). Vous devriez obtenir 14 comme réponse de console.
+
+\section*{activité 1.8}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fonction(x,b):
+    y = 4 * x + b
+    return y 
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur renvoyée par cette fonction si on prend x = 3 et b = 3 ?
+
+\vspace{0.15cm}
+Vérifiez votre réponse à l'aide de la console.
+
+\section*{activité 1.9}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def annonce(num, prov, dest):
+    if dest != "0":
+        msg = f"le train n° {num} en provenance de {prov} et à 
+        destination de {dest}, entre en gare."
+    else:
+        msg = f"le train n° {num} en provenance de {prov} entre en gare. 
+        Ce train est terminus Triffouillis-les-Oies."
+    return msg
+
+mon_msg = annonce(4242, "Paris", "0")
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur de la variable mon\_msg après l'exécution de ce programme ?
+
+Vérifiez votre réponse à l'aide de la console.
+
+\newpage 
+
+\section*{activité 1.10}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fct(a,b):
+    if a < 5 and b > 2 :
+        return 42
+    else :
+        return 24
+
+val = ma_fct(6, 3)
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur de la variable val après l'exécution de ce programme ?
+
+Vérifiez votre réponse à l'aide de la console.
+
+\section*{activité 1.11}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fct(a,b):
+    if a < 5 or b > 2 :
+        return 42
+    else :
+        return 24
+
+val = ma_fct(6, 3)
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur de la variable val après l'exécution de ce programme ?
+
+Vérifiez votre réponse à l'aide de la console.
+
+\section*{activité 1.12}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fct(a,b):
+    if a < 5 or b > 2 :
+        return 42
+    else :
+        return 24
+
+val = ma_fct(6, 3)
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur de la variable val après l'exécution de ce programme ?
+
+Vérifiez votre réponse à l'aide de la console.
+
+\newpage
+
+\section*{activité 1.13}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fct(a):
+    b = 0
+    while a > 2:
+        b = b + 1
+    return b
+
+val = ma_fct(6)
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur de la variable val après l'exécution de ce programme ?
+
+Vérifiez votre réponse à l'aide de la console.
+
+\section*{activité 1.14}
+Soit la fonction suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def ma_fct(a):
+    b = 3
+    while a > 0:
+        b = b + a
+    return b
+
+val = ma_fct(6)
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Quelle est la valeur de la variable val après l'exécution de ce programme ?
+
+Vérifiez votre réponse à l'aide de la console.
+
+\section*{activité 1.15}
+On désire programmer une fonction qui prend en paramètre le rayon d'un cercle et renvoie son aire :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+import math
+
+def aire_cercle(...):
+    aire = math.pi*r**2
+    return ...
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Complétez la fonction aire\_cercle ci-dessus (remplacez les ...).
+
+\section*{activité 1.16}
+On désire programmer une fonction qui prend en paramètre un nombre et qui renvoie la chaîne de caractères "pair" si le nombre est pair et "impair" dans le cas contraire
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+import math
+
+def pair_impair(n):
+    if ... % 2 == 0:
+        return ...
+    else :
+        return "impair"
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Complétez la fonction pair\_impair ci-dessus (remplacez les ...).
+
+\section*{activité 1.17}
+On désire écrire une fonction rebours qui permet d'afficher un compte à rebours à l'écran. Cette fonction prend en paramètre la valeur de départ.
+\vspace{0.15cm}
+
+Exemple : si on tape dans la console rebours(5), on doit obtenir :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+5
+4
+3
+2
+1
+0
+\end{boxedverbatim}
+
+\vspace{0.15cm}
+Complétez la fonction rebours suivante :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+def rebours(n):
+    while ...:
+        print(n)
+        ...
+\end{boxedverbatim}
+
+\section*{activité 1.18}
+Vous êtes gérant d'un magasin et vous désirez écrire un programme Python qui calculera automatiquement le montant de la facture des clients.
+
+\vspace{0.15cm}
+Tout client qui achète au moins 5 fois le même article se voit octroyer une remise de 5 \% (uniquement sur le montant de l'achat de cet article).
+
+\vspace{0.15cm}
+Afin de simplifier le problème, on considère qu'un client n'achète qu'un seul type d'article.
+
+\vspace{0.15cm}
+Écrivez une fonction facture qui prend en paramètre le prix unitaire de l'article et le nombre d'articles achetés. Cette fonction doit renvoyer le montant de la facture.
+
+\newpage
+
+\section*{activité 1.19}
+Vous allez créer "un générateur automatique de punition" :
+\vspace{0.15cm}
+
+Écrivez une fonction punition qui prendra 2 paramètres : une chaîne de caractère et un nombre entier
+\vspace{0.15cm}
+Par exemple :
+
+Si on passe comme paramètres à notre fonction : "Je ne dois pas discuter en classe" et 3
+
+La fonction devra permettre d'afficher :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+Je ne dois pas discuter en classe
+
+Je ne dois pas discuter en classe
+
+Je ne dois pas discuter en classe
+\end{boxedverbatim}
+
+\section*{activité 1.20}
+Écrivez une fonction multi permettant d'afficher une table de multiplication. Cette fonction devra prendre en paramètre la table désirée.
+\vspace{0.15cm}
+
+Par exemple si l'on passe le paramètre 3 à la fonction, la fonction devra permettre d'afficher :
+\vspace{0.15cm}
+
+\begin{boxedverbatim}
+1 x 3 = 3
+
+2 x 3 = 6
+
+...
+
+...
+
+10 x 3 = 30
+\end{boxedverbatim}
+
+\end{document}

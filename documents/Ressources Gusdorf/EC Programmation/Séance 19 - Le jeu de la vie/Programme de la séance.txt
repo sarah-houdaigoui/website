@@ -1,0 +1,24 @@
+Explication de ce qu'est le jeu de la vie (au tableau)
+Donner les deux règles de construction
+Faire pratiquer un peu aux élèves sur quelques exemples + correction
+
+Faire aller les élèves sur les ordis avec comme objectif de découvrir le jeu de la vie
+Deuxième objectif : trouver un maximum de structures stables et oscillantes + autres éléments remarquables
+
+__________
+
+Retour en classe entière : Regarder la vidéo 
+
+Faire avancer le planneur
+
+Aller sur les ordis inspecter le code de ScienceEtonnante pour faire fonctionner sa simulation : 
+vous pouvez ensuite faire vous même fonctionner les petits exemples qu'il présente, voire les modifier un petit peu pour voir ce que ça fait
+
+__________
+Retour en classe entière : Suite de la vidéo avec interruption
+
+A quoi ça sert à votre avis ?
+
+Qu'est-ce qu'une machine de Turing ?
+
+Exercice : tester les règles d'évolution proposées

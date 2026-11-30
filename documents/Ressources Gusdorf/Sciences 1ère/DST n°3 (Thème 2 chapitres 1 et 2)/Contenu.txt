@@ -1,0 +1,44 @@
+DST n°3 : Enseignement scientifique de 1ère
+
+Déjà traités :
+En partie - Spectres sonores et instruments de musique (2417) et Perception du bruit lors d'un concert (3172)
+Totalement - Masse, Tension, Fréquence (2413)
+
+Sujets possibles :
+- Gamme tempérée et guitare classique (2392) chapitres 1&2
+- La guitare électrique (2411) chapitres 1&2
+- Autour d'une gamme (4995) demi-exercice chapitre 2
+- Gamme tempérée et gamme de Pythagore (3385) chapitre 2
+
+2392 et 2411 très semblables :
+2392 partie 1 (chapitre 2 gamme tempérée) scolaire ; partie 2 (chapitre 1 relation fréquence longueur corde) très calculatoire
+2411 partie 1 (chapitre 2 gamme tempérée) manque une question 1, bien guidé + algorithmique ; partie 2 (chapitre 1) calcul de fréquence et paramètres fréquence corde : très graphique
+
+Pour le DST : 2411 ; 3385 (éventuellement en retirant la dernière question)
+tiers-temps :
+Pour s'entraîner : 2392 partie 1 (bonus : 2392 partie 2) et partie 2 du 4995 (début du texte à réécrire)
+
+Chapitres 3&4 (DM et DST 4) :
+- 2411 chapitres 3&4 (1 exercice)	à garder pour le DST n°4
+- 2417 chapitre 3 (demi-exo)
+- 3172 chapitre 4 (demi-exo)
+- 3180 et 5006 chapitres 1&4 (1 exercice)
+- 4999 chapitres 1&3 (1 exercice)
++ regarder les sujets exclusivement chapitre 3 et chapitre 4
+- 3382 : chapitre 3 (1 exercice) 	DM
+
+Barème :
+2411 : 
+2 - 2pt 
+3 - 3pt
+4a - 1pt
+4b - 1pt
+4c - 1pt
+4d - 2pt
+
+3385 :
+1 - 1pt
+2 - 2pt5 (tiers temps)
+3 - 2pt
+4a - 2pt5 (tiers temps)
+4b - 2pt

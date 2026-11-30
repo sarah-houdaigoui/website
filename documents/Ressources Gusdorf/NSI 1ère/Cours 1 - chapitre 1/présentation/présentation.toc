@@ -1,0 +1,6 @@
+\select@language {french}
+\beamer@sectionintoc {1}{Pr\IeC {\'e}sentations}{2}{0}{1}
+\beamer@sectionintoc {2}{Programme de l'ann\IeC {\'e}e}{4}{0}{2}
+\beamer@sectionintoc {3}{L'\IeC {\'e}preuve du BAC}{13}{0}{3}
+\beamer@subsectionintoc {3}{1}{En Premi\IeC {\`e}re}{13}{0}{3}
+\beamer@subsectionintoc {3}{2}{En Terminal}{14}{0}{3}

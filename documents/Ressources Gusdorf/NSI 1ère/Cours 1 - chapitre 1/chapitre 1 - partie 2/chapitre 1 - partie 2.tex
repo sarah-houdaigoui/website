@@ -1,0 +1,337 @@
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{algorithm}
+\usepackage{enumitem}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage[noend]{algpseudocode}
+\renewcommand{\P}{\mathcal{P}}
+\renewcommand{\algorithmicforall}{\textbf{for each}}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{type1cm}
+
+\theoremstyle{plain}
+%\renewtheorem{theorem}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{claim}[theorem]{Claim}
+%\newtheorem{corollary}[theorem]{Corollary}
+%\theoremstyle{definition}
+%\newtheorem{definition}{Definition}
+
+
+%\usepackage[pdftex,colorlinks,linkcolor=black,urlcolor=black,citecolor=black]{hyperref}
+\usepackage{csquotes}
+
+%couleur du diapo
+\definecolor{lightblue}{RGB}{0,153,153}
+
+\usetheme{Warsaw}
+\setbeamercolor{structure}{fg=lightblue}
+\title{Chapitre 1 - partie 2}
+\subtitle{Python : les bases}
+\author{Numérique et Sciences Informatiques (NSI)}
+\date{31/08/2021}
+
+\begin{document}
+
+\small
+
+\begin{frame}
+	\titlepage
+\end{frame}
+
+\begin{frame}
+	\tableofcontents[firstsection=-3]
+\end{frame}
+
+\section{Les expressions et les booléens}
+
+\subsection{Introduction}
+\begin{frame}[fragile]
+	\frametitle{Introduction}
+	En Python, "4 est égal à 5" s'écrira 
+	\begin{block}{}
+	\begin{verbatim} 4 == 5 \end{verbatim}
+	\end{block}
+	
+	\vspace{0.15cm}
+	\pause
+	$4 == 5$ est appelé une expression, une expression est soit vraie ($True$ comme $7 == 7$), soit fausse ($False$ comme $4 == 5$).
+	
+	\vspace{0.15cm}
+	\pause 
+	Un booléen (abrégé en bool) est un type de données qui ne peut prendre que deux valeurs : vrai ($True$) ou faux ($False$). Une expression est soit $True$, soit $False$.
+	
+	\vspace{0.15cm}
+	\pause
+	A la place de l'opérateur "==" il est possible d'utiliser l'opérateur "!=" qui signifie "différent de".
+	Par exemple $7 != 7$ est $False$ alors que $5 != 4$ est $True$.
+
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Introduction}
+    D'autres opérateurs :
+    \begin{itemize}[label=\textbullet]
+        \item "strictement inférieur à" <
+        \item "strictement supérieur à" >
+        \item "inférieur ou égal à" <=
+        \item "supérieur ou égal à" >=
+    \end{itemize}
+    
+    \vspace{0.15cm}
+    Par exemple $5 < 6$ est $True$ alors que $5 > 5$ est $False$.
+\end{frame}
+
+\subsection{Le "or", le "and" et le "not"}
+\begin{frame}[fragile]
+	\frametitle{Le "or", le "and" et le "not"}
+	
+	Il est aussi de combiner plusieurs expressions grâce aux opérateurs logiques $or$ et $and$. Une combinaison d'expression est aussi une expression.
+	
+	\begin{block}{}
+	\begin{verbatim}
+	exp1 = 5 == 5 and 8 >= 6
+	exp2 = 5 != 5 or 9 > 13
+	\end{verbatim}
+	\end{block}
+	
+	Que valent exp1 et exp2 à la fin de ce programme ? \pause \ding{222} $True$ et $False$
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Le "or", le "and" et le "not"}
+	\begin{figure}
+	    \centering
+	    \includegraphics[scale=0.5]{table_or.png}
+	    \caption{Table de vérité pour le or}
+	    %\label{fig:my_label}
+	\end{figure}
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Le "or", le "and" et le "not"}
+	\begin{figure}
+	    \centering
+	    \includegraphics[scale=0.5]{table_and.png}
+	    \caption{Table de vérité pour le and}
+	    %\label{fig:my_label}
+	\end{figure}
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Le "or", le "and" et le "not"}
+	\begin{figure}
+	    \centering
+	    \includegraphics[scale=0.5]{table_not.png}
+	    \caption{Table de vérité pour le not}
+	    %\label{fig:my_label}
+	\end{figure}
+\end{frame}
+
+\section{Les conditions}
+\begin{frame}[fragile]
+	\frametitle{Les conditions}
+	
+	\begin{block}{}
+	\begin{verbatim}
+si expression:
+    suite_instruction1
+sinon:
+    suite_instruction2
+	\end{verbatim}
+	\end{block}
+	
+	\pause
+	\begin{block}{}
+	\begin{verbatim}
+a = 4
+b = 7
+if a < b:
+    print("Je suis toto.");
+    print("Je n'aime pas titi.")
+else:
+    print("Je suis titi.")
+    print("Je n'aime pas toto.")
+print("En revanche, j'aime le Python.")
+	\end{verbatim}
+	\end{block}
+	
+\end{frame}
+
+\section{La boucle while}
+\begin{frame}[fragile]
+\frametitle{La boucle while}
+	
+\begin{block}{}
+\begin{verbatim}
+while expression:
+    instruction1
+    instruction2
+suite programme
+\end{verbatim}
+\end{block}
+	
+\pause
+\ding{222} Possibilité de boucles infinies
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{La boucle while}
+	
+	\begin{block}{}
+	\begin{verbatim}
+i = 0
+while i < 3  :
+    print(i)
+    i = i + 1
+print("FIN")
+	\end{verbatim}
+	\end{block}
+	
+	Qu'affiche ce programme ?
+	
+	\pause 
+	\begin{block}{}
+	\begin{verbatim}
+0
+1
+2
+FIN
+	\end{verbatim}
+	\end{block}
+
+\end{frame}
+
+\begin{frame}
+	\frametitle{Place à la pratique !}
+	% numéros des activités à faire
+	\centering \Large Activités 1.9 à 1.20
+\end{frame}
+
+\section{Variables locales et variables globales}
+
+\subsection{Variables et fonctions}
+\begin{frame}[fragile]
+	\frametitle{Variables et fonctions}
+	
+	\begin{block}{}
+	\begin{verbatim}
+def ma_fonc():
+    i = 5
+ma_fonc()
+print(i)
+    \end{verbatim}
+    \end{block}
+    
+    Que se passe-t-il lorsque l'on exécute ce programme ? \pause \ding{222} erreur (à la 4e ligne)
+    
+    \begin{block}{}
+	\begin{verbatim}
+	NameError: name 'i' is not defined
+    \end{verbatim}
+    \end{block}
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Variables et fonctions}
+	
+	\begin{block}{}
+	\begin{verbatim}
+i = 3
+def ma_fonc():
+    i = 5
+ma_fonc()
+print(i) 
+    \end{verbatim}
+    \end{block}
+    
+    Que se passe-t-il lorsque l'on exécute ce programme ? \pause \ding{222} il affiche 3.
+    
+    \pause
+    \begin{block}{}
+	\begin{verbatim}
+i = 3
+def ma_fonc():
+    print(i)
+ma_fonc()
+    \end{verbatim}
+    \end{block}
+    \ding{222} Une variable globale peut être utilisée dans une fonction.
+    
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Variables et fonctions}
+	
+	\begin{block}{}
+	\begin{verbatim}
+i = 3
+def ma_fonc():
+    i = 5
+    print(i)
+ma_fonc()
+    \end{verbatim}
+    \end{block}
+    
+    Que se passe-t-il lorsque l'on exécute ce programme ? \pause \ding{222} il affiche 5.
+
+\end{frame}
+
+\begin{frame}[fragile]
+	\frametitle{Variables et fonctions}
+	
+	\begin{block}{}
+	\begin{verbatim}
+i = 3
+def ma_fonc():
+    i = i + 1
+ma_fonc()
+print(i)
+    \end{verbatim}
+    \end{block}
+    
+    Que se passe-t-il lorsque l'on exécute ce programme ? \pause
+    \ding{222} il renvoie une erreur : \textit{"UnboundLocalError: local variable 'i' referenced before assignment"}
+    
+    \pause
+	\begin{block}{}
+	\begin{verbatim}
+i = 3
+def ma_fonc():
+    global i
+    i = i + 1
+ma_fonc()
+print(i)
+    \end{verbatim}
+    \end{block}
+    
+    \pause \ding{222} Le mot-clé global permet de modifier une variable globale.
+    
+\end{frame}
+
+\subsection{Les effets de bord}
+\begin{frame}[fragile]
+	\frametitle{Les effets de bord}
+	
+	On parle d'effet de bord quand une fonction modifie l'état d'une variable globale.
+	
+	\pause Les effets de bord c'est "mal" ! Mais pourquoi est-ce "mal" ?
+	
+	\pause 
+	\begin{itemize}[label=\ding{222}]
+	\item Ils rendent parfois les programmes difficilement lisibles (difficilement compréhensibles).
+	\item Ils provoquent parfois des comportements non désirés par le programmeur (programme faux).
+	\end{itemize}
+\end{frame}
+
+\end{document}

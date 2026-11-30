@@ -1,0 +1,240 @@
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{algorithm}
+\usepackage{enumitem}
+\usepackage{pifont}
+\usepackage{xcolor}
+\usepackage[noend]{algpseudocode}
+\renewcommand{\P}{\mathcal{P}}
+\renewcommand{\algorithmicforall}{\textbf{for each}}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{type1cm}
+
+\theoremstyle{plain}
+%\renewtheorem{theorem}{Theorem}
+%\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{claim}[theorem]{Claim}
+%\newtheorem{corollary}[theorem]{Corollary}
+%\theoremstyle{definition}
+%\newtheorem{definition}{Definition}
+
+
+%\usepackage[pdftex,colorlinks,linkcolor=black,urlcolor=black,citecolor=black]{hyperref}
+\usepackage{csquotes}
+
+%couleur du diapo
+\definecolor{lightblue}{RGB}{0,153,153}
+
+\usetheme{Warsaw}
+\setbeamercolor{structure}{fg=lightblue}
+\title{Chapitre 1}
+\subtitle{Les réseaux sociaux}
+\author{Sciences Numériques et Technologie (SNT)}
+\date{31/08/2021}
+
+\begin{document}
+
+\small
+
+\begin{frame}
+	\titlepage
+\end{frame}
+
+\begin{frame}
+    \tableofcontents
+\end{frame}
+
+\section{Introduction}
+
+\begin{frame}{Introduction}
+    \begin{itemize}[label=\textbullet]
+        \item Qu'est-ce qu'un réseau social ? Quels sont les critères déterminants ?
+        \item Citer des exemples de réseaux sociaux ?
+    \end{itemize}
+\end{frame}
+
+\section{Les réseaux sociaux : des graphes d'interactions}
+\subsection{Représentation d'un réseau social}
+
+\begin{frame}{Représentation d'un réseau social}
+    Imaginez un réseau social ayant 6 abonnés (A, B, C, D, E et F) où :
+\begin{itemize}[label=\textbullet]
+    \item A est ami avec B, C et D
+    \item B est ami avec A et D
+    \item C est ami avec A, E et D
+    \item D est ami avec tous les autres abonnés
+    \item E est ami avec C, D et F
+    \item F est ami avec E et D
+\end{itemize}
+
+\pause
+\begin{figure}
+    \centering
+    \includegraphics[scale=0.6]{graphe1.png}
+    %\caption{Caption}
+    %\label{fig:my_label}
+\end{figure}
+\end{frame}
+
+\begin{frame}{A vous !}
+    Construisez un graphe de réseau social à partir des informations suivantes :
+\begin{itemize}[label=\textbullet]
+    \item A est ami avec B et E
+    \item B est ami avec A et C
+    \item C est ami avec B,F et D
+    \item D est ami avec C,F et E
+    \item E est ami avec A,D et F
+    \item F est ami avec C, D et E
+\end{itemize}
+
+\end{frame}
+
+\subsection{Paramètres d'un graphe}
+
+\begin{frame}{Chaîne}
+\textbf{Chaîne :} Dans un graphe, une chaîne reliant un sommet x à un sommet y est définie par une suite finie d'arêtes consécutives, reliant x à y.
+    
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe1.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+\pause 
+Exemple : A-B-D-C
+\end{frame}
+
+\begin{frame}{Distance entre 2 sommets}
+\textbf{Distance entre 2 sommets :} La distance entre deux sommets d'un graphe est le nombre minimum d'arêtes d'une chaîne allant de l'un à l'autre.
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe1.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+Quelle est la distance entre A et F ?
+
+\pause
+\ding{222} La distance entre A et F est 2.
+\end{frame}
+
+\begin{frame}{Excentricité}
+\textbf{Excentricité :} L'excentricité d'un sommet est la distance maximale existant entre ce sommet et les autres sommets du graphe.
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe1.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+Quelle est l'excentricité de A ?
+
+\pause
+\ding{222} L'excentricité de A est 2.
+\end{frame}
+
+\begin{frame}{Centre }
+\textbf{Centre :} On appelle centre d'un graphe, le sommet d'excentricité minimale (le centre n'est pas nécessairement unique).    
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe1.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+Quel est le centre de ce graphe ?
+
+\pause
+\ding{222} Le centre est D. 
+\end{frame}
+
+\begin{frame}{Rayon}
+\textbf{Rayon :} On appelle rayon d'un graphe G, l'excentricité d'un centre de G.
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe1.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+Quel est le rayon de ce graphe ?
+
+\pause
+\ding{222} Le rayon est 1 (excentricité de son centre D). 
+\end{frame}
+
+\begin{frame}{Diamètre}
+\textbf{Diamètre :} On appelle diamètre d'un graphe G, la distance maximale entre deux sommets du graphe G.
+
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe1.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+Quel est le diamètre de ce graphe ?
+
+\pause
+\ding{222} Le diamètre est 2. 
+\end{frame}
+
+\begin{frame}{A vous !}
+\begin{figure}
+\centering
+\includegraphics[scale=0.6]{graphe2.png}
+%\caption{Caption}
+%\label{fig:my_label}
+\end{figure}
+
+Déterminez le (ou les) centre(s) de ce graphe, en déduire le rayon de ce graphe. Déterminez le diamètre de ce graphe.
+\end{frame}
+
+\section{Le "petit monde" de Milgram}
+
+\begin{frame}{Vidéo}
+    \centering \Large https://www.youtube.com/watch?v=gOiIQ0qGiCc
+\end{frame}
+
+\begin{frame}{Analyse de la vidéo}
+    \begin{itemize}[label=\textbullet]
+        \item Qu'est-ce que veut dire l'expression "petit monde" ? et l'expression "6 degrés de séparation" ?
+        \pause
+        \item Qu'est-ce que l'expérience de Milgram ?
+        \pause
+        \item Quelle(s) critique(s) peut-on faire de l'expérience de Milgram ?
+        \pause
+        \item Quelle est l'effet des réseaux sociaux sur les degrés de séparation ?
+    \end{itemize}
+\end{frame}
+
+\section{A vous de jouer : analyse d'un réseau social}
+
+\begin{frame}{A vous de jouer : analyse d'un réseau social}
+    \begin{itemize}[label=\textbullet]
+        \item Sur ordinateur
+        \item Par deux
+        \item Analyse d'un réseau social : choisissez un réseau social et répondez aux questions de la feuille d'activité.
+        \item Travail ramassé à la fin de l'heure, mais non noté.
+    \end{itemize}
+\end{frame}
+
+\section{Critique des réseaux sociaux}
+
+
+\end{document}

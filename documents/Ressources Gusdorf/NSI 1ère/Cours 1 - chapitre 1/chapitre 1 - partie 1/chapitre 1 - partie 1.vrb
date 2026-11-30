@@ -1,0 +1,14 @@
+\frametitle{Les fonctions et le mot clé return}
+	\begin{block}{}
+	\begin{verbatim}
+	def ma_fonction(i):
+    d = 5
+    z = i + d
+	\end{verbatim}
+	\end{block}
+
+	\begin{figure}
+	\centering
+	\includegraphics[scale=0.5]{fonction3.png}
+	%\caption{}%
+	\end{figure}

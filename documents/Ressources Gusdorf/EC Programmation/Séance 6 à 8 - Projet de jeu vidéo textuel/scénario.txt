@@ -1,0 +1,38 @@
+Jeu vidéo textuel de moi :
+
+Avant : Quel est ton prénom ?
+
+
+Lieu 0 (lieu d'introduction, inaccessible durant le jeu) : Devant l'école Georges Gusdorf
+Vision d'une chose inhabituelle : la vie scolaire manigance quelque chose
+
+Tu arrives comme tous les matins devant l'école Georges Gusdorf. Cependant, en traversant la cour de l'école, tu remarques Chlotilde et Agnès en train de discuter dans le bureau de la vie scolaire : elles sont penchées sur un gros carton et semblent être en train de manigancer quelque chose. Tu dois absolument découvrir ce qui se trame !
+
+Tu es devant la porte d'entrée de l'école. Pour connaître les instructions utilisables, tu peux taper "aide".
+
+Lieu 1 : L'entrée
+Jean-Marc à qui parler
+Gel hydroalcoolique à mettre sinon pas possibilité de passer
+Jean-Marc demander objet perdu pour camarade
+
+Tu es dans le hall d'entrée de l'école, Jean-Marc le surveillant est là avec une bouteille de gel hydroalcoolique à la main.
+Jean-Marc dit : "Bonjour *prénom* ! N'oublies pas de mettre du gel."
+
+Si essai de quitter le lieu :
+Jean-Marc te dit : "Hé ! Où tu vas comme ça ? Tu n'as pas mis de gel !". Vous ne pouvez pas quitter le hall d'entrée.
+
+Lieu 2 : Le couloir
+Regarder dans le bureau de la directrice
+Indices : affiches sur les murs
+Qqn de ta classe qui se ballade, poser question
+
+Lieu 3 : Classe (cours de M. Dussausse)
+Parler -> il faut lever la main
+3 fois ou sortir -> Tu reçois une alerte : game over
+Lever la main -> tu demandes à sortir
+
+Lieu 4 : Bibliothèque
+Si tu vas à la bibliothèque sans y être autorisé : game over
+Il faut demander à Jean-Marc la permission
+Fouiller
+Finalement tu trouves ce que tu cherches : un carton rempli de bonbons (il y a un gouter surprise de prévu après l'école !) 

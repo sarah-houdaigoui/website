@@ -1,0 +1,9 @@
+Barème :
+
+Noté sur 3 
+0 -- rien rendu, le néant
+1 -- travail très partiel et ne respectant pas les consignes, beaucoup d'éléments manquants
+2 -- travail convenable, qui respecte un bon nombre des points mentionnés en consignes, 
+mais il manque des éléments/les éléments ne sont pas assez explicités
+3 -- travail satisfaisant qui respecte l'intégralité des consignes, bien présenté, précis
+
